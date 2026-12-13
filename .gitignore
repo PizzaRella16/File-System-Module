@@ -1,0 +1,9 @@
+# compiled binaries and build files
+fsm
+fsm-asan
+*.o
+
+# editor files
+*.swp
+.idea/
+.vscode/
